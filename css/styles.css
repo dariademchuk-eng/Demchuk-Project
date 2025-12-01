@@ -1,0 +1,67 @@
+body {
+	background-color: #f9b7ad;
+	color: #022b78;
+}
+h1 {
+	text-align: center;
+}
+
+hr {
+	margin-left: 0;
+}
+
+hr.hr-thin5 {
+	height: 5px;
+}
+
+hr.hr-thin8 {
+	height: 8px;
+}
+
+hr.hr-thick2 {
+	height: 2px;
+}
+
+hr.hr-thick1 {
+	height: 1px;
+}
+
+hr.hr-medium {
+	height: 4px;
+}
+
+hr.hr-len-long {
+	width: 90%;
+}
+
+hr.hr-len-shot {
+	width: 50%;
+}
+
+hr.hr-len-uppermedium {
+	width: 80%;
+}
+
+hr.hr-len-medium {
+	width: 60%;
+}
+
+a {
+	color: #ffe200;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;      
+}
+
+table tr th{
+	padding:10px;
+}
+
+table tr td{
+	padding:10px;
+}
